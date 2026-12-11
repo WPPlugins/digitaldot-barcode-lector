@@ -1,0 +1,7 @@
+.ddbc-admin-page .dd-config-colors {display:flex;gap:24px;flex-wrap:wrap;margin-bottom:16px}
+.ddbc-admin-page .dd-config-colors input {width:64px;height:40px;padding:2px}
+.ddbc-admin-page .dd-config-preview {padding:18px;border:1px dashed var(--edge);border-radius:9px;margin:12px 0 18px}
+.ddbc-admin-page .dd-config-preview .dd-bc-trigger {pointer-events:none}
+.ddbc-admin-page .dd-config-range {width:100%;margin-bottom:18px}
+.ddbc-admin-page .dd-config-save {position:sticky;bottom:0;background:#f5f7fa;padding:14px 0;z-index:2}
+.ddbc-admin-page #dd-auth-status:empty {display:none}

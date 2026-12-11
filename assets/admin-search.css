@@ -1,0 +1,77 @@
+/* Scoped WordPress admin product search. */
+.ddbc-admin-page .dd-search-layout { max-width: 1140px; }
+.ddbc-admin-page .dd-search-tabs { display:flex;gap:18px;margin:24px 0 20px;border-bottom:1px solid #dce4ee; }
+.ddbc-admin-page .dd-search-tabs a { text-decoration:none;color:#516078;padding:12px 6px 14px;font-size:14px;font-weight:650;border-bottom:3px solid transparent; }
+.ddbc-admin-page .dd-search-tabs .dd-search-tabs__active { color:#1d53e6;border-color:#1d53e6; }
+.ddbc-admin-page .dd-search-session:empty, .ddbc-admin-page .dd-search-session[hidden] { display:none; }
+.ddbc-admin-page .dd-search-session { background:#eff4ff;border:1px solid #bdcbf8;border-radius:10px;padding:11px 14px;margin:0 0 15px;color:#243e70; }
+.ddbc-admin-page .dd-search-session--error { background:#fff2f3;border-color:#f4bec6;color:#a3212e; }
+.ddbc-admin-page .dd-search-form-panel { padding:30px; }
+.ddbc-admin-page .dd-search-section-heading { display:flex;align-items:flex-start;justify-content:space-between;gap:18px; }
+.ddbc-admin-page .dd-search-section-heading p {margin-bottom:20px;}
+.ddbc-admin-page .dd-search-source-label {padding:5px 11px;border-radius:30px;font-size:12px;font-weight:650;background:#eaf0ff;color:#2252c9;white-space:nowrap;}
+.ddbc-admin-page .dd-search-fields {display:grid;grid-template-columns:minmax(175px,.35fr) minmax(0,1fr);gap:15px;}
+.ddbc-admin-page .dd-search-fields input, .ddbc-admin-page .dd-search-fields select {min-height:48px;margin-bottom:13px;background:#fff;}
+.ddbc-admin-page .dd-search-actions {display:flex;align-items:center;gap:9px;flex-wrap:wrap;}
+.ddbc-admin-page .dd-search-actions button {min-height:43px;}
+.ddbc-admin-page .dd-search-actions button:disabled {opacity:.5;cursor:not-allowed;}
+.ddbc-admin-page .dd-search-actions .dd-search-camera {background:#eaf0ff;border:1px solid #c1d0fc;color:#1d53e6;}
+.ddbc-admin-page .dd-search-actions .dd-search-camera:hover:not(:disabled) {background:#dce6ff;}
+.ddbc-admin-page .dd-search-actions .dd-search-clear {background:transparent;border:1px solid #d5e0ea;color:#4b5d72;}
+.ddbc-admin-page .dd-search-actions .dd-search-clear:hover {background:#f4f7fc;}
+.ddbc-admin-page .dd-search-hint {margin-top:18px;margin-bottom:0;}
+.ddbc-admin-page .dd-search-qr {background:#f7f9fd;border:1px solid #dce5f3;border-radius:9px;padding:12px 15px;margin-top:17px;}
+.ddbc-admin-page .dd-search-qr[hidden] {display:none;}
+.ddbc-admin-page #dd-search-qr-content {overflow-wrap:anywhere;font-family:ui-monospace,Consolas,monospace;max-height:140px;overflow:auto;background:white;padding:9px;border-radius:5px;margin:8px 0;}
+.ddbc-admin-page .dd-search-results-heading {display:flex;align-items:center;gap:14px;margin:18px 0 13px;}
+.ddbc-admin-page .dd-search-results-heading h2 {margin:0;}
+.ddbc-admin-page #dd-search-count {font-size:13px;color:#62748a;}
+.ddbc-admin-page .dd-search-results {display:grid;gap:16px;}
+.ddbc-admin-page .dd-search-empty, .ddbc-admin-page .dd-search-notice {padding:42px 24px;text-align:center;color:#62748a;background:#fff;border:1px dashed #c9d5e4;border-radius:15px;}
+.ddbc-admin-page .dd-search-empty strong {display:block;margin:4px 0 6px;font-size:16px;color:#25364b;}
+.ddbc-admin-page .dd-search-empty p {margin:0;}
+.ddbc-admin-page .dd-search-empty__icon {display:block;font-size:34px;color:#9badd0;}
+.ddbc-admin-page .dd-search-notice--error {border-color:#f5bdc7;color:#a3212e;background:#fff5f6;}
+.ddbc-admin-page .dd-search-notice--warn {border-color:#efdeac;color:#755316;background:#fff9e6;}
+.ddbc-admin-page .dd-search-card {background:#fff;border:1px solid #dfe6ee;border-radius:15px;overflow:hidden;box-shadow:0 5px 18px #0c234009;}
+.ddbc-admin-page .dd-search-card__main {display:flex;gap:20px;align-items:center;padding:22px 24px 14px;}
+.ddbc-admin-page .dd-search-card__thumb {width:110px;height:110px;flex:0 0 auto;border:1px solid #e7edf4;background:#f4f7fb;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#a2afc1;font-size:26px;overflow:hidden;}
+.ddbc-admin-page .dd-search-card__thumb img {width:100%;height:100%;object-fit:contain;}
+.ddbc-admin-page .dd-search-card__header {min-width:0;}
+.ddbc-admin-page .dd-search-card__top {display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;}
+.ddbc-admin-page .dd-search-card__id {font-size:12px;color:#718096;font-weight:650;}
+.ddbc-admin-page .dd-search-card__status {font-size:11px;font-weight:750;border-radius:50px;padding:4px 9px;background:#edf2f7;color:#516078;}
+.ddbc-admin-page .dd-search-card__status--active {background:#e6f8ed;color:#23623d;}
+.ddbc-admin-page .dd-search-card__status--draft {background:#fff3dc;color:#916123;}
+.ddbc-admin-page .dd-search-card__status--archived {background:#e9eff7;color:#5d6984;}
+.ddbc-admin-page .dd-search-card h3 {font-size:20px;line-height:1.3;letter-spacing:-.025em;margin:0 0 7px;}
+.ddbc-admin-page .dd-search-card__subtitle {font-size:13px;margin:0;color:#718096;}
+.ddbc-admin-page .dd-search-card__details {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px 22px;padding:17px 24px 22px;margin:0;}
+.ddbc-admin-page .dd-search-detail {min-width:0;}
+.ddbc-admin-page .dd-search-detail dt {font-size:12px;color:#718096;margin:0 0 5px;}
+.ddbc-admin-page .dd-search-detail dd {font-size:14px;font-weight:650;margin:0;color:#293d53;overflow-wrap:anywhere;}
+.ddbc-admin-page .dd-search-card__variants {margin:0 24px 18px;border-top:1px solid #e7edf4;padding-top:13px;}
+.ddbc-admin-page .dd-search-card__variants summary {cursor:pointer;font-size:13px;font-weight:650;}
+.ddbc-admin-page .dd-search-card__variants ul {padding-left:18px;font-size:13px;color:#56687f;}
+.ddbc-admin-page .dd-search-card__variants li {margin:6px 0;}
+.ddbc-admin-page .dd-search-card__footer {padding:15px 24px;background:#f8fafe;border-top:1px solid #e7edf4;display:flex;justify-content:flex-end;}
+.ddbc-admin-page .dd-search-card__edit {display:inline-flex;align-items:center;border-radius:8px;padding:10px 16px;background:#1d53e6;color:#fff;font-size:13px;font-weight:700;text-decoration:none;}
+.ddbc-admin-page .dd-search-card__edit:hover {background:#153db0;color:#fff;}
+.ddbc-admin-page .dd-search-more {padding:15px;background:#fff4dc;border-radius:9px;color:#866027;}
+.ddbc-admin-page .dd-search-bottom {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:24px;font-size:13px;color:#718096;}
+@media(max-width:700px){
+.ddbc-admin-page .dd-search-fields {grid-template-columns:1fr;gap:0;}
+.ddbc-admin-page .dd-search-form-panel {padding:20px;}
+.ddbc-admin-page .dd-search-source-label {display:none;}
+.ddbc-admin-page .dd-search-card__details {grid-template-columns:repeat(2,minmax(0,1fr));}
+.ddbc-admin-page .dd-search-card__main {padding:18px;gap:12px;}
+.ddbc-admin-page .dd-search-card__thumb {width:82px;height:82px;}
+.ddbc-admin-page .dd-search-card h3 {font-size:17px;}
+.ddbc-admin-page .dd-search-card__details {padding:12px 18px 18px;}
+.ddbc-admin-page .dd-search-card__footer {padding:12px 18px;}
+}
+@media(max-width:420px){
+.ddbc-admin-page .dd-search-card__details {grid-template-columns:1fr 1fr;gap:10px;}
+.ddbc-admin-page .dd-search-card__thumb {width:70px;height:70px;}
+.ddbc-admin-page .dd-search-card__edit {width:100%;justify-content:center;}
+}

@@ -1,0 +1,60 @@
+s-app-nav { display: none; } /* Navigation is rendered by Shopify App Bridge. */
+/* Additional administrator scanner controls; original panel stylesheet is untouched. */
+.dd-admin-finder { border-color: #cad9fd; }
+.dd-admin-finder__buttons { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+.dd-admin-finder__buttons button:disabled { opacity: .48; cursor: not-allowed; }
+.dd-admin-finder__buttons .dd-camera-action { color: #1d53e6; background: #eaf0ff; border: 1px solid #b8caff; }
+.dd-admin-finder__buttons .dd-camera-action:hover:not(:disabled) { background: #dce7ff; }
+.dd-camera-hint { margin-top: 10px; }
+#dd-admin-finder-result { margin-top: 10px; }
+#dd-admin-finder-result p { margin: 0 0 10px; }
+#dd-admin-finder-result .dd-admin-message--error { color: #a2212e; }
+#dd-admin-finder-result .dd-admin-message--success { color: #155c2f; }
+.dd-product-link { display: block; padding: 11px 13px; border: 1px solid #dfe6ee; border-radius: 8px; text-decoration: none; margin-top: 8px; background: #f9fbff; }
+.dd-product-link:hover { border-color: #9cb8f5; background: #f2f6ff; }
+.dd-product-link strong { color: #152437; }
+.dd-product-link span { display: block; font-size: 13px; margin-top: 3px; color: #62748a; }
+
+/* Standalone, same-origin camera popup. No Shopify credentials or product API in this page. */
+.dd-scanner-page { color: #152437; background: #f5f7fa; margin: 0; font: 15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif; }
+.dd-scanner-page * { box-sizing: border-box; }
+.dd-scanner-page__container { max-width: 720px; margin: 0 auto; padding: 30px 24px 50px; }
+.dd-scanner-page__eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #1d53e6; }
+.dd-scanner-page h1 { font-size: 28px; letter-spacing: -.03em; margin: 6px 0 10px; }
+.dd-scanner-page p { color: #62748a; margin: 0 0 15px; }
+.dd-scanner-preview { position: relative; border-radius: 15px; overflow: hidden; background: #101b2e; margin: 18px 0 14px; aspect-ratio: 4/3; }
+.dd-scanner-preview video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.dd-scanner-preview__frame { position: absolute; inset: 25% 10%; border: 2px solid #f5f7fa; border-radius: 10px; pointer-events: none; box-shadow: 0 0 0 999px #0a152423; }
+.dd-scanner-page__status { background: white; border: 1px solid #dfe6ee; border-radius: 9px; padding: 10px 12px; margin: 0 0 14px; }
+.dd-scanner-page__status.dd-scanner-error { border-color: #f3c7ce; color: #a2212e; }
+.dd-scanner-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 0 0 14px; }
+.dd-scanner-actions button, .dd-scanner-file { font: 600 14px system-ui; color: white; border: 0; border-radius: 9px; background: #1d53e6; padding: 12px 15px; cursor: pointer; }
+.dd-scanner-actions button:hover, .dd-scanner-file:hover { background: #153db0; }
+.dd-scanner-actions .dd-scanner-secondary { background: #e9efff; color: #1d53e6; }
+.dd-scanner-actions .dd-scanner-secondary:hover { background: #d9e4fc; }
+.dd-scanner-page p.dd-scanner-page__code { color: #152437; font-weight: 700; overflow-wrap: anywhere; }
+.dd-scanner-page__help { font-size: 13px; }
+.dd-scanner-page [hidden] { display: none !important; }
+@media(max-width:600px) {.dd-scanner-page__container { padding: 20px 14px 35px; } .dd-scanner-preview { aspect-ratio: 3/4; }}
+
+/* v1.7.0: quick access within Barcode Lector App Home iframe only. */
+.dd-admin-quick[hidden], .dd-admin-quick__panel[hidden] { display: none !important; }
+.dd-admin-quick { position: fixed; bottom: max(24px, env(safe-area-inset-bottom)); right: max(24px, env(safe-area-inset-right)); z-index: 40; font: 14px/1.45 system-ui, sans-serif; color: #152437; }
+.dd-admin-quick__toggle { display: flex; align-items: center; justify-content: center; width: 58px; height: 58px; margin-left: auto; border: 0; border-radius: 50%; background: #1d53e6; color: #fff; box-shadow: 0 6px 22px #13295446; cursor: pointer; }
+.dd-admin-quick__toggle:hover { background: #153db0; }
+.dd-admin-quick__toggle:focus-visible, .dd-admin-quick__panel button:focus-visible, .dd-admin-quick__panel input:focus-visible { outline: 3px solid #96b8fd; outline-offset: 2px; }
+.dd-admin-quick__panel { box-sizing: border-box; width: min(350px, calc(100vw - 28px)); max-height: min(65vh, 550px); overflow: auto; border: 1px solid #cbd7ea; border-radius: 15px; background: white; box-shadow: 0 12px 40px #13295438; margin-bottom: 12px; padding: 16px; }
+.dd-admin-quick__panel * { box-sizing: border-box; }
+.dd-admin-quick__heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 15px; margin-bottom: 12px; }
+.dd-admin-quick__heading button { font-size: 24px; line-height: 1; padding: 0 6px; color: #66788d; background: transparent; border: 0; cursor: pointer; }
+.dd-admin-quick__panel label { display: block; font-weight: 600; margin: 0 0 6px; }
+.dd-admin-quick__panel input { width: 100%; min-height: 42px; padding: 9px 10px; border: 1px solid #b7c7db; border-radius: 8px; color: #152437; font: inherit; }
+.dd-admin-quick__actions { display: flex; gap: 9px; flex-wrap: wrap; margin-top: 12px; }
+.dd-admin-quick__actions button { background: #1d53e6; color: #fff; cursor: pointer; border: 0; border-radius: 7px; min-height: 40px; padding: 8px 13px; font: 600 13px system-ui; }
+.dd-admin-quick__actions button:last-child { background: #e8efff; color: #1d53e6; }
+.dd-admin-quick__actions button:disabled { opacity: .5; cursor: not-allowed; }
+#dd-admin-quick-result { margin-top: 12px; }
+#dd-admin-quick-result p { margin: 0 0 9px; }
+#dd-admin-quick-result .dd-admin-message--error { color: #a2212e; }
+#dd-admin-quick-result .dd-admin-message--success { color: #155c2f; }
+@media(max-width:600px) { .dd-admin-quick { bottom: max(12px, env(safe-area-inset-bottom)); right: max(12px, env(safe-area-inset-right)); } .dd-admin-quick__toggle { width: 52px; height: 52px; } }
